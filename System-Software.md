@@ -1,5 +1,5 @@
 # Paka
-Is the system's package manager
+`paka` Is the system's package manager
 
 switches:
 ```
