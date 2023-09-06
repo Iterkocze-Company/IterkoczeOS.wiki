@@ -11,3 +11,7 @@ switches:
 
 # Freeze
 `freeze` Is the tool for creating operating system builds for distribution
+
+switches:
+
+`freeze has no switches`
