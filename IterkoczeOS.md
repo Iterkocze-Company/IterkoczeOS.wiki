@@ -1,2 +1,2 @@
 # Filesystem
-`/programs` and `/programs/local` - Where bigger system and user downloaded programs (using the package manager) are installed. These are programs that require more than one executable or script file to run
+`/programs` and `/programs/local` - Where bigger, more complex system and user downloaded programs (using the package manager) are installed. These are programs that require more than one executable or script file to run
