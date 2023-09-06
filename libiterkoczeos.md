@@ -4,6 +4,7 @@ The original library is written in C, thus it can be used natively in C and C++ 
 
 Currently available bindings:
 - Python, `import libiterkoczeos`
+- C#, `using Iterkocze.LibiterkoczeOS`
 
 # API
 
