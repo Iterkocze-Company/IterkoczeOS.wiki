@@ -4,3 +4,5 @@
 `/usr/*` - Where system pre-installed libraries, docs, programs etc. are. This directory and its subdirectories should not be edited manually, with the exception of `/usr/local`, although it's best to leave it for the IterkoczeOS package manager
 
 `usr/local/*` - Where user installed libraries, docs, programs etc. are 
+
+`/sources` - Where IterkoczeOS sources should go should you choose to download them
