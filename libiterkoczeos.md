@@ -3,7 +3,7 @@ libiterkoczeos is the main system's library for os-specific features.
 The original library is written in C, thus it can be used natively in C and C++ projects. To do so, include `libiterkoczeos.h` located in `/usr/include`
 
 Currently available bindings:
-- Python, `import libiterkoczeos`
+- Python, `import libiterkoczeospy`
 - C#, `using Iterkocze.LibiterkoczeOS`
 
 # API
