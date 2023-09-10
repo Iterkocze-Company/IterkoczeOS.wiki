@@ -6,7 +6,7 @@ and link using `-literkoczeos`
 
 Currently available bindings:
 - Python, `import libiterkoczeospy`
-- C#, `using Iterkocze.LibiterkoczeOS`
+- C#, `dotnet add package Iterkocze.Libiterkoczeos --no-restore` `using Iterkocze.LibiterkoczeOS`
 
 # API
 
