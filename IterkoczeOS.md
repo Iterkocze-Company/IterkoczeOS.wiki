@@ -6,3 +6,10 @@
 `usr/local/*` - Where user installed libraries, docs, programs etc. are 
 
 `/sources` - Where IterkoczeOS sources should go should you choose to download them
+
+# System user
+After installation, there are two accounts intended for use on the system. `root` and `user`.
+
+`user` is throughout this wiki referred to as the system user.
+
+The default password for both of the accounts is `123`
