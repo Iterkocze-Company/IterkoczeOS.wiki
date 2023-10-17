@@ -13,3 +13,5 @@ After installation, there are two accounts intended for use on the system. `root
 `user` is throughout this wiki referred to as the system user.
 
 The default password for both of the accounts is `123`
+
+Most actions on the system do not require root privileges and can be done as the system user.
