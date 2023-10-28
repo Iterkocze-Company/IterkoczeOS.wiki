@@ -1,13 +1,15 @@
 # Paka
 `paka` Is the system's package manager
 
-switches:
+usage: `paka [command] [option]`
 
-`-D` or `--download` `<package to download>` Downloads a package
+commands:
 
-`-U` or `--uninstall` `<package to uninstall>` Safely uninstalls a package and all its dependencies 
+`package -D` or `package --download` `<package to download>` Downloads a package
 
-`-R` or `--remove` `<package to uninstall>` Uninstalls a package, but keeps all dependencies 
+`package -C` or `package --uninstall` `<package to uninstall>` Safely uninstalls a package and all its dependencies 
+
+`package -R` or `package --remove` `<package to uninstall>` Uninstalls a package, but keeps all dependencies 
 
 # Freeze
 `freeze` Is the tool for creating operating system builds for distribution
