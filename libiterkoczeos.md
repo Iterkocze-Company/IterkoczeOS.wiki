@@ -14,4 +14,3 @@ Currently available bindings:
 
 `GetSystemVersion()`
 
-`IsVM()`
