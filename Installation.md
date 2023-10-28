@@ -24,6 +24,11 @@ password: 123
 Download the raw build of IterkoczeOS using `links iterkoczeos.xlx.pl` <br>
 Make sure that the downloded raw build is named `iterkoczeos.tar.xz`<br>
 Run the installation script `./os-install` and follow the instructions provided <br>
+After the script has finished installing IterkoczeOS, reboot into your new installation and login using<br>
+```
+username: user
+password: 123
+```
 
 ### Manual installation 
 You need to have a working Linux environment set up for a manual installation. Whether it be a live CD or your own installation <br>
