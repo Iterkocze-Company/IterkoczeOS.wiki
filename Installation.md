@@ -69,9 +69,7 @@ Bind /dev using `mount -v --bind /dev /mnt/dev` <br>
 And chroot `chroot /mnt` <br>
 Configure the bootloader using `grub-mkconfig -o /boot/grub/grub.cfg` <br>
 
-Network configuration has to be done before you boot into IterkoczeOS
+Network configuration for eth0 is done automatically if you encounter any problems with your Internet connection, diagnose the problem and change your interface in `/etc/sysconfig/ifconfig`
 ```
-ip link show
-vim /etc/sysconfig/ifconfig.enp6s0
-Change the network interface to the correct one shown by ip link show
+ip link a
 ```
