@@ -31,6 +31,8 @@ password: 123
 ```
 
 ### Manual installation 
+If you prefer, you can download the release outside of your installation environment for an offline installation https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2111062&authkey=!ANFgnBZCJ69olfg
+
 You need to have a working Linux environment set up for a manual installation. Whether it be a live CD or your own installation <br>
 In this example, I'm using Arch live CD<br>
 Boot up/prepare your environment and make sure you have:
@@ -39,7 +41,6 @@ Boot up/prepare your environment and make sure you have:
 - GRUB
 - About 6 GB of free drive space minimum
 - About 1 GB of free RAM
-- A working keyboard is also a nice thing to have for QOL (you don't need a mouse)
 - Proper VM settings, if using one
 
 All commands are run as root <br>
