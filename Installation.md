@@ -12,6 +12,7 @@ IterkoczeOS is officially tested and supported only in VirtualBox. You can use h
 Make sure your VM with IterkoczeOS has the following settings before proceeding with installation <br>
 Settings -> System -> Motherboard -> Pointing Device -> USB Tablet <br>
 Settings -> Display -> 3D Acceleration = OFF
+Settings -> Display -> Graphics Controller -> VBoxVGA
 
 ### Installation using the official installation medium
 Download `iterkoczeos.iso` from https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2110996&authkey=!AAe8Y7fM8UlIdHQ <br>
