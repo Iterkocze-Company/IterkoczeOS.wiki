@@ -7,7 +7,9 @@ Either using the official installation medium and using the automated script wit
 Downloading the raw system build and installing it manually (recommended for installing on a physical computer)
 
 ### Note about installing IterkoczeOS in a VM
-IterkoczeOS is currently only supported in VirtualBox with specific settings. Make sure your VM with IterkoczeOS has the following settings before proceeding with installation <br>
+IterkoczeOS is officially tested and supported only in VirtualBox. You can use hypervisors of choice, but for the best experience, it is recommended to use VirtualBox. 
+
+Make sure your VM with IterkoczeOS has the following settings before proceeding with installation <br>
 Settings -> System -> Motherboard -> Pointing Device -> USB Tablet <br>
 Settings -> Display -> 3D Acceleration = OFF
 
