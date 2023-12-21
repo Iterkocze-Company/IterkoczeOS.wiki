@@ -3,6 +3,8 @@
 
 `/programs/user` - Not managed by the system or package manager. For personal use, if you wanna install Dwarf Fortress for example
 
+`/programs/data` - Used by certain programs to store their files.
+
 `/usr/*` - Where system pre-installed libraries, docs, programs etc. are. This directory and its subdirectories should not be edited manually.
 
 `/usr/local/*` - Where user installed libraries, docs, programs etc. are 
