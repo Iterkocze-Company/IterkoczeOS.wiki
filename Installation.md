@@ -1,4 +1,11 @@
 # Installation
+
+### System requirements  (minimum)
+
+- 64-bit Dual Core CPU
+- 1 GB of installed RAM
+- 3 GB free drive space
+
 When it comes to installation, you have two options. <br>
 Either using the official installation medium and using the automated script within it (recommended for quick VM installs) <be>
 
@@ -43,7 +50,7 @@ Boot up/prepare your environment and make sure you have:
 - tar and xz
 - fdisk
 - GRUB
-- About 6 GB of free drive space minimum
+- About 3 GB of free drive space minimum
 - About 1 GB of free RAM
 - Proper VM settings, if using one
 
