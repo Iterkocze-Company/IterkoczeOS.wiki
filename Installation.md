@@ -14,6 +14,7 @@ Make sure your VM with IterkoczeOS has the following settings before proceeding 
 Settings -> System -> Motherboard -> Pointing Device -> USB Tablet <br>
 Settings -> Display -> 3D Acceleration = OFF
 Settings -> Display -> Graphics Controller -> VBoxVGA
+Settings -> General -> Basic -> Version -> Other/Unknown (64-bit)
 
 Download `IterkoczeOS.iso` from https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2110996&authkey=!AAe8Y7fM8UlIdHQ <br>
 
