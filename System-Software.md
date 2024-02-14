@@ -1,5 +1,5 @@
 # Paka
-`paka` Is the system's package manager
+`paka` Is the system's package manager. Some packages are provided in source form.
 
 usage: `paka [command] [option]`
 
