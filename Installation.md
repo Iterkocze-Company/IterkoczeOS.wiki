@@ -7,7 +7,7 @@ Either using the official installation medium and using the automated script wit
 Downloading the raw system build and installing it manually (recommended for installing on a physical computer that you care about)
 ## Using the official installation ISO
 
-### Note about installing IterkoczeOS in a VM
+#### Note about installing IterkoczeOS in a VM
 IterkoczeOS is officially tested and supported only in VirtualBox. You can use hypervisors of choice, but for the best experience, it is recommended to use VirtualBox. 
 
 Make sure your VM with IterkoczeOS has the following settings before proceeding with installation <br>
@@ -18,6 +18,8 @@ Settings -> Display -> Graphics Controller -> VBoxVGA
 Download `IterkoczeOS.iso` from https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2110996&authkey=!AAe8Y7fM8UlIdHQ <br>
 
 After the installer boots, press enter to go to the command prompt. You should see `tc@box:~$`. This means you booted successfully.
+
+![Booted IterkoczeOS installer](https://github.com/Iterkocze-Company/IterkoczeOS/blob/main/figure1.PNG?raw=true)
 
 Now, switch to root. Issue `sudo su` in the command prompt and `cd /`.
 
