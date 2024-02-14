@@ -1,10 +1,11 @@
 # Installation
 When it comes to installation, you have two options. <br>
-Either using the official installation medium and using the automated script within it (recommended for quick VM installs) <br>
+Either using the official installation medium and using the automated script within it (recommended for quick VM installs) <be>
 
 <b>or</b> <br>
 
-Downloading the raw system build and installing it manually (recommended for installing on a physical computer)
+Downloading the raw system build and installing it manually (recommended for installing on a physical computer that you care about)
+## Using the official installation ISO
 
 ### Note about installing IterkoczeOS in a VM
 IterkoczeOS is officially tested and supported only in VirtualBox. You can use hypervisors of choice, but for the best experience, it is recommended to use VirtualBox. 
@@ -14,27 +15,23 @@ Settings -> System -> Motherboard -> Pointing Device -> USB Tablet <br>
 Settings -> Display -> 3D Acceleration = OFF
 Settings -> Display -> Graphics Controller -> VBoxVGA
 
-### Installation using the official installation medium
-Download `iterkoczeos.iso` from https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2110996&authkey=!AAe8Y7fM8UlIdHQ <br>
-It's a netinstaller for IterkoczeOS
+Download `IterkoczeOS.iso` from https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2110996&authkey=!AAe8Y7fM8UlIdHQ <br>
 
-Boot up the ISO and login using
-```
-username: root
-password: 123
-```
+After the installer boots, press enter to go to the command prompt. You should see `tc@box:~$`. This means you booted successfully.
+
+Now, switch to root. Issue `sudo su` in the command prompt and `cd /`.
+
 (Tip: Every default password in IterkoczeOS is 123)
 
-Download the raw build of IterkoczeOS using `links iterkoczeos.xlx.pl` <br>
-Make sure that the downloded raw build is named `iterkoczeos.tar.xz`<br>
 Run the installation script `./os-install` and follow the instructions provided <br>
 After the script has finished installing IterkoczeOS, reboot into your new installation and login using<br>
 ```
 username: user
 password: 123
 ```
+You can change the username later
 
-### Manual installation 
+## Manual installation 
 If you prefer, you can download the release outside of your installation environment for an offline installation https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2111062&authkey=!ANFgnBZCJ69olfg
 
 You need to have a working Linux environment set up for a manual installation. Whether it be a live CD or your own installation <br>
