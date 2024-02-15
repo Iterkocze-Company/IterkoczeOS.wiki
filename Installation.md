@@ -42,10 +42,13 @@ password: 123
 You can change the username later
 
 ## Manual installation 
-If you prefer, you can download the release outside of your installation environment for an offline installation https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2111062&authkey=!ANFgnBZCJ69olfg
+If you prefer, you can download the raw system and install it by hand
 
-You need to have a working Linux environment set up for a manual installation. Whether it be a live CD or your own installation <br>
-In this example, I'm using Arch live CD<br>
+You can extract it from `IterkoczeOS.iso`. Search for a file named `iterkoczeos.tar.xz`
+[instructions on how to extract this file](https://wiki.tinycorelinux.net/doku.php?id=wiki:remastering#unpacking)
+
+You need to have a working Linux environment set up for a manual installation. Whether it be a live CD or your own installation
+
 Boot up/prepare your environment and make sure you have:
 - tar and xz
 - fdisk
@@ -69,8 +72,6 @@ w
 mkfs.ext4 /dev/XXXX (Replace XXXX with your device and partition identifier)
 mount /dev/XXXX /mnt
 cd /mnt
-pacman -Sy links
-links https://iterkoczeos.xlx.pl
 tar -xvpf <system_tarball>
 rm <system_tarball>
 grub-install --boot-directory=/mnt/boot /dev/XXXX
