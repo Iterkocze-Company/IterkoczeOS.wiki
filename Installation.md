@@ -72,6 +72,7 @@ w
 mkfs.ext4 /dev/XXXX (Replace XXXX with your device and partition identifier)
 mount /dev/XXXX /mnt
 cd /mnt
+mv <system_tarball> ./
 tar -xvpf <system_tarball>
 rm <system_tarball>
 grub-install --boot-directory=/mnt/boot /dev/XXXX
