@@ -23,7 +23,7 @@ Settings -> Display -> 3D Acceleration = OFF <br>
 Settings -> Display -> Graphics Controller -> VBoxVGA <br>
 Settings -> General -> Basic -> Version -> Other/Unknown (64-bit) <br>
 
-Download `IterkoczeOS.iso` from https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2110996&authkey=!AAe8Y7fM8UlIdHQ <br>
+Download `IterkoczeOS.iso` from [here](https://onedrive.live.com/download?resid=BB120FC63B0CB79F%2111115&authkey=!AOTuYk_mm9_geX0) <br>
 
 After the installer boots, press enter to go to the command prompt. You should see `tc@box:~$`. This means you booted successfully.
 
