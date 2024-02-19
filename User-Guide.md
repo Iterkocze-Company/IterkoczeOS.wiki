@@ -32,4 +32,6 @@ network={
 
 Keep in mind, that not every network card is supported by IterkoczeOS and some might have missing firmware. You can check for any error messages sent by the kernel `dmesg | grep -i firmware`. This command will output any kernel messages related to firmware. If you notice that firmware for your device is missing, you can message me and request for it to be added in the next release, or install it yourself from [here](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/tree/)
 
+If you decide to send me a request, please include the full name of your device as reported by the kernel. Download the `pciutils` package using `paka package -D pciutils` and run `lspci`.
+
 
