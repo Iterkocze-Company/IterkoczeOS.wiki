@@ -42,4 +42,17 @@ If you wish, you can compile the kernel or userspace programs with special optim
 
 Due to GitHub's file size limit, I can't upload the kernel source, but all you need is the configuration file which you can find on your system in the `/boot` directory. Execute `uname -r` to see the current kernel version. Example output: `6.1.11IterkoczeOS`. From this output, We can learn, that the current IterkoczeOS kernel version is `6.1.11`. Download the corresponding version from [kernel.org](https://kernel.org)
 
-Unpack the kernel using `tar xf <kernel tarball>`
+Unpack the kernel using `tar xf <kernel tarball>` and `cd` to it.
+
+```
+make mrproper
+cp -v /boot/config-<kernel version>-IterkoczeOS ./.config
+make menuconfig
+```
+
+Verify, that the configuration got loaded properly.
+
+![make menuconfig](https://raw.githubusercontent.com/Iterkocze-Company/IterkoczeOS/main/figure2.PNG)
+
+Under `General setup` you should see the local version value set to `IterkoczeOS`. If it is, the configuration is loaded properly and you can now modify the kernel settings
+
