@@ -18,3 +18,18 @@ After that, IterkoczeOS will connect you to this network at startup. You can reb
 
 `ifdown wlan0 && ifup wlan0`
 
+#### No password
+
+If the network you are connecting to isn't password protected, create /etc/sysconfig/wpa_supplicant-wlan0.conf with the following content
+```
+network={
+  ssid="<SSID>"
+  key_mgmt=NONE
+}
+```
+
+#### Troubleshooting
+
+Keep in mind, that not every network card is supported by IterkoczeOS and some might have missing firmware. You can check for any error messages sent by the kernel `dmesg | grep -i firmware`. This command will output any kernel messages related to firmware. If you notice that firmware for your device is missing, you can message me and request for it to be added in the next release, or install it yourself from [here](https://git.kernel.org/pub/scm/linux/kernel/git/firmware/linux-firmware.git/tree/)
+
+
