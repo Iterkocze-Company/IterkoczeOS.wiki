@@ -52,7 +52,7 @@ make menuconfig
 
 Verify, that the configuration got loaded properly.
 
-![make menuconfig](https://raw.githubusercontent.com/Iterkocze-Company/IterkoczeOS/main/figure2.PNG)
+![make menuconfig](https://raw.githubusercontent.com/Iterkocze-Company/IterkoczeOS/main/img/figure2.PNG)
 
 Under `General setup` you should see the local version value set to `IterkoczeOS`. If it is, the configuration is loaded properly and you can now modify the kernel settings
 
