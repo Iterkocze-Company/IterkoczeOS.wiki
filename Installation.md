@@ -27,7 +27,7 @@ Download `IterkoczeOS.iso` from [here](https://onedrive.live.com/download?resid=
 
 After the installer boots, press enter to go to the command prompt. You should see `tc@box:~$`. This means you booted successfully.
 
-![Booted IterkoczeOS installer](https://github.com/Iterkocze-Company/IterkoczeOS/blob/main/figure1.PNG?raw=true)
+![Booted IterkoczeOS installer](https://github.com/Iterkocze-Company/IterkoczeOS/blob/main/img/figure1.PNG?raw=true)
 
 Now, switch to root. Issue `sudo su` in the command prompt and `cd /`.
 
