@@ -34,4 +34,12 @@ Keep in mind, that not every network card is supported by IterkoczeOS and some m
 
 If you decide to send me a request, please include the full name of your device as reported by the kernel. Download the `pciutils` package using `paka package -D pciutils` and run `lspci`.
 
+# Optimizing the kernel/programs for your CPU 
 
+If you wish, you can compile the kernel or userspace programs with special optimizations for your current platform. All source code of IterkoczeOS is available [here](https://github.com/Iterkocze-Company/IterkoczeOS-Source)
+
+### Compiling the IterkoczeOS kernel
+
+Due to GitHub's file size limit, I can't upload the kernel source, but all you need is the configuration file which you can find on your system in the `/boot` directory. Execute `uname -r` to see the current kernel version. Example output: `6.1.11IterkoczeOS`. From this output, We can learn, that the current IterkoczeOS kernel version is `6.1.11`. Download the corresponding version from [kernel.org](https://kernel.org)
+
+Unpack the kernel using `tar xf <kernel tarball>`
