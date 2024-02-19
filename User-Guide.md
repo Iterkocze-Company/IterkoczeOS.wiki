@@ -20,7 +20,7 @@ After that, IterkoczeOS will connect you to this network at startup. You can reb
 
 #### No password
 
-If the network you are connecting to isn't password protected, create /etc/sysconfig/wpa_supplicant-wlan0.conf with the following content
+If the network you are connecting to isn't password protected, create `/etc/sysconfig/wpa_supplicant-wlan0.conf` with the following content
 ```
 network={
   ssid="<SSID>"
