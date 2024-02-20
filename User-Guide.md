@@ -57,3 +57,8 @@ Verify, that the configuration got loaded properly.
 
 Under `General setup` you should see the local version value set to `IterkoczeOS`. If it is, the configuration is loaded properly and you can now modify the kernel settings
 
+# Creating formula files for Paka
+
+You can create custom packages which will be managed by Paka. Open your file manager and navigate to `/programs/system/paka/formula`. Now click with the right mouse button and from the menu select `Create new... -> formula`. Open it in any text editor, and fill in the required information. 
+
+Now, you can run `paka package -D <your formula name>`
