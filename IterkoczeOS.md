@@ -11,7 +11,7 @@
 
 `/usr/user/` - UNIX directory not managed by the system or package manager. Intended for manually installed programs that were not included with IterkoczeOS or are not in Paka's repository. Items in this directory will have the lowest priority aka if the system needs a library, it searches in `/usr` first, then in `/usr/local` and only if it can't find it in those  directories, it uses whatever is in `/usr/user`
 
-`/var/ui` - Where UI files for GUI programs are stored. So if you want to introduce a dark mode to IterkoczeOS Notepad for example, change it in here. But don't do that, because it is a system directory
+`/var/ui` - Where UI files for GUI programs are stored. So if you want to introduce a dark mode to IterkoczeOS Notepad, for example, then go for it.
 
 `/sources` - Where IterkoczeOS sources should go should you choose to download them
 
