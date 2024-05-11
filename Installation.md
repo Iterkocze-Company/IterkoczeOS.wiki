@@ -80,7 +80,9 @@ vim etc/fstab (edit it to your needs)
 
 Bind /dev using `mount -v --bind /dev /mnt/dev` <br>
 And chroot `chroot /mnt` <br>
-Configure the bootloader using `grub-mkconfig -o /boot/grub/grub.cfg` <br>
+Configure the bootloader using `grub-mkconfig -o /boot/grub/grub.cfg` <be>
+
+## Diagnosing Network Issues 
 
 Network configuration for eth0 is done automatically if you encounter any problems with your Internet connection, diagnose the problem and change your interface in `/etc/sysconfig/ifconfig`
 ```
