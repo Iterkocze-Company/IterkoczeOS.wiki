@@ -6,12 +6,12 @@
 - 1 GB of installed RAM
 - 3 GB free drive space
 
-When it comes to installation, you have two options. <br>
-Either using the official installation medium and using the automated script within it (recommended for quick VM installs) <be>
+When it comes to installation, you have two options. <be>
+<p align="center">Either using the official installation medium and using the automated script within it (recommended for quick VM installs)</p> <be>
 
-<b>or</b> <br>
+<p align="center"><b>or</b></p> <br>
 
-Downloading the raw system build and installing it manually (recommended for installing on a physical computer that you care about)
+<p align="center">Downloading the raw system build and installing it manually (recommended for installing on a physical computer that you care about)</p>
 ## Using the official installation ISO
 
 #### Note about installing IterkoczeOS in a VM
