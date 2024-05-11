@@ -15,7 +15,7 @@ Downloading the raw system build and installing it manually (recommended for ins
 ## Using the official installation ISO
 
 #### Note about installing IterkoczeOS in a VM
-IterkoczeOS is officially tested and supported only in VirtualBox. You can use hypervisors of choice, but for the best experience, it is recommended to use VirtualBox. 
+*IterkoczeOS is officially tested and supported only in VirtualBox.*
 
 Make sure your VM with IterkoczeOS has the following settings before proceeding with installation <br>
 Settings -> System -> Motherboard -> Pointing Device -> USB Tablet <br>
