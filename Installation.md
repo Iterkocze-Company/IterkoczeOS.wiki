@@ -30,7 +30,7 @@ After the installer boots, press enter to go to the command prompt. You should s
 
 Now, switch to root. Issue `sudo su` in the command prompt and `cd /`.
 
-(Tip: Every default password in IterkoczeOS is 123)
+<i>(Tip: Every default password in IterkoczeOS is 123)</i>
 
 Run the installation script `./os-install` and follow the instructions provided <br>
 After the script has finished installing IterkoczeOS, reboot into your new installation and login using<br>
