@@ -9,7 +9,7 @@
 When it comes to installation, you have two options. <be>
 <p align="center">Either using the official installation medium and using the automated script within it (recommended for quick VM installs)</p> <be>
 
-<p align="center"><b>or</b></p> <br>
+<p align="center"><b>or</b></p>
 
 <p align="center">Downloading the raw system build and installing it manually (recommended for installing on a physical computer that you care about)</p>
 ## Using the official installation ISO
