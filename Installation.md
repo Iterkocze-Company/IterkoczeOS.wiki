@@ -11,7 +11,7 @@ When it comes to installation, you have two options. <be>
 
 <p align="center"><b>or</b></p>
 
-<p align="center">Downloading the raw system build and installing it manually (recommended for installing on a physical computer that you care about)</p>
+<p align="center">Downloading the raw system build and installing it manually<br>(recommended for installing on a physical computer that you care about)</p>
 ## Using the official installation ISO
 
 #### Note about installing IterkoczeOS in a VM
