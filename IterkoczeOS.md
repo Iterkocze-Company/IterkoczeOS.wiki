@@ -13,7 +13,7 @@
 
 `/var/ui` - Where UI files for GUI programs are stored. So if you want to introduce a dark mode to IterkoczeOS Notepad, for example, then go for it.
 
-`/sources` - Where IterkoczeOS sources should go should you choose to download them
+`/sources` - Where IterkoczeOS sources should go if you choose to download them
 
 # System user
 After installation, there are two accounts intended for use on the system. `root` and `user`.
