@@ -1,0 +1,14 @@
+IterkoczeOS follows the following versioning schema: **[MAJOR].[MINOR]**
+
+**MAJOR** is incremented when:
+
+- New software is added to the base system
+- Software is removed from the base system
+
+_Learn more about the base and core parts of IterkoczeOS here_
+
+**MINOR** is incremented when:
+
+- Bugfixes are implemented
+- Visual configuration not affecting the functionality changes
+- Minor changes to services and startup programs
