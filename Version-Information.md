@@ -11,4 +11,4 @@ _Learn more about the base and core parts of IterkoczeOS here_
 
 - Bugfixes are implemented
 - Visual configuration not affecting the functionality changes
-- Minor changes to services and startup programs
+- Minor changes are implemented to services and startup programs
