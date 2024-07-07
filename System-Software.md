@@ -3,13 +3,17 @@
 
 usage: `paka [command] [option]`
 
-commands:
+Commands:
 
 `package -D` or `package --download` `<package to download>` Downloads a package
 
 `package -C` or `package --uninstall` `<package to uninstall>` Safely uninstalls a package and all its dependencies 
 
 `package -R` or `package --remove` `<package to uninstall>` Uninstalls a package, but keeps all dependencies 
+
+Switches:
+
+`--sandbox` Installs all packages in sandbox mode, meaning that the root installation folder is no longer `/` but a subdirectory in `/tmp/paka-sandbox-(package name)`
 
 # Freeze
 `freeze` Is the tool for creating operating system builds for distribution
