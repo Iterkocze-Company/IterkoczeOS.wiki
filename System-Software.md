@@ -15,6 +15,8 @@ Switches:
 
 `--sandbox` Installs all packages in sandbox mode, meaning that the root installation folder is no longer `/` but a subdirectory in `/tmp/paka-sandbox-(package name)`
 
+`--debug` Displays additional information
+
 # Freeze
 `freeze` Is the tool for creating operating system builds for distribution
 
