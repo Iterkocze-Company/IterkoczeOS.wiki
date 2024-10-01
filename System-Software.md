@@ -17,6 +17,27 @@ Switches:
 
 `--debug` Displays additional information
 
+### Paka Formula File Syntax
+
+Paka uses formula files to download, configure and install software on your system. All formula files can be found in `/programs/system/paka/formula`
+
+Formula files have 3 "procedures" `INFO` `INSTALL` 'REMOVE'
+
+the INFO procedure contains all package metadata
+
+the INSTALL procedure contains installation instructions, and the REMOVE procedure contains removal instructions 
+
+### Procedures
+
+INFO:
+
+    `SRC_URL` - [Required] The package URL to download
+    `AUTO_REMOVE` [Optional] Whether to use the auto remove feature. This feature tries to remove the files installed by the package. The list of potential files is located in the local package database `/programs/system/paka/db`
+    `BIN | SRC` [Optional] indicates the package type
+    `LIB` [Optional] indicates the package kind
+    `HOLD` [Optional] If enabled, temporary data of the package won't be removed
+    `NO_DOWNLOAD` [Optional] If enabled, Paka won't attempt to download `SRC_URL`
+
 # Freeze
 `freeze` Is the tool for creating operating system builds for distribution
 
