@@ -7,7 +7,7 @@ switch to root using `su`.
 
 First, you'll need to obtain the SSID of the network you'd like to connect to.
 
-`iw wlan0 | egrep "signal|SSID"`
+`iw dev wlan0 scan | egrep "signal|SSID"`
 
 This command will display a list of network SSIDs and their signals in your range.
 
