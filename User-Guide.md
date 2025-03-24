@@ -1,7 +1,8 @@
 # Connecting To a Network 
 ## Ethernet
 ## Wi-Fi
-**Since IterkoczeOS 3.2**
+> [!NOTE]
+> Since IterkoczeOS 3.2
 #### WPA
 switch to root using `su`.
 
