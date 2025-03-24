@@ -26,6 +26,11 @@ Download `IterkoczeOS.iso` from [here](https://onedrive.live.com/download?resid=
 
 After the installer boots, press enter to go to the command prompt. You should see `tc@box:~$`. This means you booted successfully.
 
+> [!WARNING]  
+> If you encounter errors about "Not enough memory to boot this image" <br />
+> This could mean that your BIOS did not report the correct RAM amount of your computer. <br />
+> In this case, before pressing 'enter', type "corepure64 mem=[correct RAM amount]"
+
 ![Booted IterkoczeOS installer](https://github.com/Iterkocze-Company/IterkoczeOS/blob/main/img/figure1.PNG?raw=true)
 
 Now, switch to root. Issue `sudo su` in the command prompt and `cd /`.
