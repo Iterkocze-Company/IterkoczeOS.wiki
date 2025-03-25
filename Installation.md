@@ -3,7 +3,7 @@
 ### System requirements  (minimum)
 
 - 64-bit Dual Core CPU
-- 1 GB of installed RAM
+- 2 GB of RAM
 - 3 GB free drive space
 
 When it comes to installation, you have two options. <be>
