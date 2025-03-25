@@ -63,3 +63,6 @@ Under `General setup` you should see the local version value set to `IterkoczeOS
 You can create custom packages which will be managed by Paka. Navigate to `/programs/system/paka/formula` and copy any formula file. Open it in any text editor, and fill in the required information. 
 
 Now, you can run `paka package -D <your formula name>`
+
+## Creating .iterkoczeospkg packages
+Prepare your compiled program/library in a directory, then run `paka util --create-package .`
