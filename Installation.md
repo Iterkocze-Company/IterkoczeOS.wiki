@@ -14,7 +14,7 @@ When it comes to installation, you have two options. <be>
 <p align="center">Downloading the raw system build and installing it manually<br>(recommended for installing on a physical computer that you care about)</p>
 
 ## Using the official installation ISO
-*IterkoczeOS is officially tested and supported only in VirtualBox.*
+*IterkoczeOS is tested developed in VirtualBox.*
 
 Make sure your VM with IterkoczeOS has the following settings before proceeding with installation <br>
 Settings -> System -> Motherboard -> Pointing Device -> USB Tablet <br>
