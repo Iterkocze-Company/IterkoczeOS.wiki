@@ -12,7 +12,7 @@ First, you'll need to obtain the SSID of the network you'd like to connect to.
 
 This command will display a list of network SSIDs and their signals in your range.
 
-Next, you will have to make a configuration file. This file will be used at the IterkoczeOS startup to connect you to that network automatically
+Next, you will have to make a configuration file. This file will be used when IterkoczeOS boots up to connect you to that network automatically
 
 `wpa_passphrase <SSID> <PASSWORD> > /etc/sysconfig/wpa_supplicant-wlan0.conf`
 
