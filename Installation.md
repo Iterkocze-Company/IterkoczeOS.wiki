@@ -96,3 +96,11 @@ Network configuration for eth0 is done automatically if you encounter any proble
 ```
 ip link a
 ```
+### Wi-Fi
+#### Hardware support
+If you encounter problems with your WiFi network card, check if your hardware is supported in IterkoczeOS.
+You can check the name of your card by running `lspci`
+and compare it to the [List of supported hardware ](#)
+#### Missing firmware 
+You can check if there are any firmware related errors by running `dmseg | grep -i firmware`
+#### No kernel drivers
