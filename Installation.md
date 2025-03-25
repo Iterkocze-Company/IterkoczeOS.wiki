@@ -90,6 +90,8 @@ Configure the bootloader using `grub-mkconfig -o /boot/grub/grub.cfg` <be>
 
 ## Diagnosing Network Issues 
 
+If using a wireless network, refer to the [[User Guide (Wi-Fi configuration)|User-Guide#wi-fi]]
+
 Network configuration for eth0 is done automatically if you encounter any problems with your Internet connection, diagnose the problem and change your interface in `/etc/sysconfig/ifconfig`
 ```
 ip link a
