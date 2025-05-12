@@ -66,3 +66,7 @@ Now, you can run `paka package -D <your formula name>`
 
 ## Creating .iterkoczeospkg packages
 Prepare your compiled program/library in a directory, then run `paka util --create-package .`
+
+# Optimizing battery usage for laptops
+
+You can use `tlp` and `upower` (both preinstalled on IterkoczeOS) to efficiently use your battery and monitor it in detail.
